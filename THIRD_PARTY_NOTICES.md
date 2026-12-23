@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-11-15
 
-**Branch reviewed:** `codex/flamebound-phase0`
+**Branch reviewed:** `main`
 
 **Scope:** repository manifests, lockfile metadata, locally installed package license metadata, source inventory, frontend assets, scientific references, and public official NASA Space Apps pages. This is a provenance inventory, not legal advice or a legal clearance.
 
@@ -18,8 +18,8 @@
 
 | Material | Path/source | Status | Finding/action |
 |---|---|---|---|
-| Project source code | Root `LICENSE` | NEEDS MANUAL REVIEW | The file is MIT and names Arkaprava Bishnu (2026). Git history also records contributions by SHWETARKA BANERJEE and umernawazneal-afk (including commits `08e22c9` and `6944c98`). Confirm all contributors with copyrightable contributions agreed to the MIT license and can authorize public distribution. Current uncommitted AI files have no Git author metadata. Do not treat the existing single-name notice as proof of all contributors’ consent. |
-| Challenge submission license | Official NASA Space Apps legal terms | VERIFIED / NEEDS MANUAL REVIEW | NASA terms require original Solution content to be freely available or under an OSI-approved open-source license. MIT is OSI-approved; team ownership/authorization across contributors still needs confirmation. |
+| Project source code | Root `LICENSE` | CONTRIBUTOR PERMISSION CONFIRMED BY PROJECT LEAD; RECORD NOT IN REPOSITORY | The file is MIT and names Arkaprava Bishnu (2026). Git history records contributions by SHWETARKA BANERJEE and umernawazneal-afk (including commits `08e22c9` and `6944c98`). The project lead confirms all contributors authorize MIT distribution; retain the confirmation record with the team. |
+| Challenge submission license | Official NASA Space Apps legal terms | VERIFIED / NEEDS MANUAL REVIEW | NASA terms require original Solution content to be freely available or under an OSI-approved open-source license. MIT is OSI-approved. Contributor permission is confirmed by the project lead; resolve PSI source and third-party material terms before claiming full release clearance. |
 | Copied/adapted code | Git history and current source | UNKNOWN | No source-attribution record identifies any code copied/adapted from third-party repositories. Git history only establishes project commits and authors; it does not prove code originality. Each contributor should confirm their additions and disclose any borrowed snippets/libraries. |
 
 ## Python dependencies and license evidence
@@ -107,7 +107,7 @@ The page depends on Google Fonts network availability. If the team later downloa
 
 ## NASA PSI datasets and documents
 
-The 54 non-placeholder files listed below are copied source materials in `data/raw/nasa_psi/`. Dataset names and local paths are taken from `data/metadata/dataset_inventory.csv`; source URLs and usage notes are taken from `data/metadata/source_registry.csv`. For all rows, NASA PSI is the recorded repository/provider, but the individual author/copyright holder and exact applicable license are **UNKNOWN** from this repository metadata. The registry itself says to check the investigation page for license/citation. Treat every row as **NEEDS MANUAL REVIEW** before public redistribution; do not assume U.S. government public-domain status for every embedded document, figure, or third-party contribution. For any source used in the submission, cite its exact title, authors/organization, PSI record/page, and local source path after checking the original record.
+The inventory has 54 source records, including one local-only sensitive workbook that is excluded from Git; 53 non-placeholder source files are tracked below in `data/raw/nasa_psi/`. Dataset names and local paths are taken from `data/metadata/dataset_inventory.csv`; source URLs and usage notes are taken from `data/metadata/source_registry.csv`. The public NASA PSI investigation pages for [PSI-25](https://psi.nasa.gov/physci/repo/data/investigations/PSI-25) and [PSI-98](https://psi.nasa.gov/physci/repo/data/investigations/PSI-98) list an investigation-level CC0-1.0 license. The repository has not established whether that metadata covers every individual file and any embedded third-party content; the PSI-26, PSI-99, and PSI-100 license metadata were not independently verified in this audit. Treat each source row as **NEEDS MANUAL REVIEW** before public redistribution, and cite the exact title, authors/organization, PSI record/page, and local source path after checking its original record.
 
 | Source record/title | Repository path | Recorded source URL | Author, license, attribution and redistribution status |
 |---|---|---|---|
@@ -209,5 +209,5 @@ Official page fetches timed out/returned 502 during this audit; search-indexed e
 - Exclude `.git`, `node_modules`, Python virtual environments/caches, `frontend/dist`, generated build output, local SQLite indexes, and local secret files. `frontend/public/` currently contains only `.gitkeep`; no standalone app assets are omitted by excluding build output.
 - The release manifest lists `THIRD_PARTY_NOTICES.md` and excludes the local-only/ignored source workbook. The flagged local workbook mentioned in `docs/data_audit_report.md` is not present in the audited working tree.
 - The existing backup predates this attribution audit and therefore does not contain this notice file. It was not overwritten. It remains an internal pre-audit snapshot, not a current submission archive.
-- Do not publicly redistribute the 54 NASA PSI source files until source-specific citation and rights are checked. A file being downloadable from PSI is not, by itself, a license determination.
-- Do not claim legal compliance until contributor authorization and the PSI document/source licenses have been confirmed.
+- Do not publicly redistribute the 53 tracked NASA PSI source files until source-specific citation and applicable rights are checked. The 54th inventory record is the excluded local-only workbook. A file being downloadable from PSI is not, by itself, a license determination.
+- Do not claim legal compliance until PSI document/source licenses and third-party dependency notices have been confirmed. Contributor permission is confirmed by the project lead; the confirmation record is not stored in this repository.

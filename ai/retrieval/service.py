@@ -60,9 +60,10 @@ def validate_citations(candidate_ids: list[str], retrieved: list[dict[str, Any]]
     citations = []
     for citation_id in dict.fromkeys(candidate_ids):
         item = by_id[citation_id]
-        citations.append({key: item[key] for key in (
+        citation = {key: item[key] for key in (
             "citation_id", "source_id", "title", "source_uri", "page",
             "content_hash", "review_status",
             "publication_date", "document_type", "location_label",
-        )})
+        ) if key in item}
+        citations.append(citation)
     return citations

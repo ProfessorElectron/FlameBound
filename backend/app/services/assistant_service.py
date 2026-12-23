@@ -327,9 +327,8 @@ class AssistantOrchestrator:
             return AssistantChatResponse(
                 status="insufficient_evidence",
                 explanation=(
-                    "Project evidence retrieval is not enabled or available for this request. "
-                    "I cannot present general model knowledge as retrieved FlameBound or NASA evidence, "
-                    "and I do not have reviewed project citations to provide."
+                    "No relevant passages were found in the available local PSI files. The indexed files may not cover this question. "
+                    "I cannot present general model knowledge as retrieved NASA evidence."
                 ),
                 bases=["unsupported"],
             )
@@ -352,17 +351,26 @@ class AssistantOrchestrator:
                 explanation=answer["explanation"] or "I do not have reviewed or indexed evidence for this project-specific question.",
                 bases=["unsupported"],
             )
-        try:
+        if _PROJECT_PATTERNS.search(question):
             citation_ids = answer.get("citation_ids", [])
-            if not citation_ids and retrieved and _PROJECT_PATTERNS.search(question):
-                citation_ids = [item["citation_id"] for item in retrieved]
-            citations = validate_citations(citation_ids, retrieved)
-        except ValueError:
-            return AssistantChatResponse(
-                status="insufficient_evidence",
-                explanation="The generated response referenced evidence that was not present in this request’s retrieval results, so I cannot present it as a supported citation.",
-                bases=["unsupported"],
-            )
+            if not citation_ids:
+                return AssistantChatResponse(
+                    status="insufficient_evidence",
+                    explanation="The assistant did not provide a citation for the retrieved PSI passages, so I cannot present its project-specific answer as evidence-backed.",
+                    bases=["unsupported"],
+                )
+            try:
+                citations = validate_citations(citation_ids, retrieved)
+            except ValueError:
+                return AssistantChatResponse(
+                    status="insufficient_evidence",
+                    explanation="The generated response referenced evidence that was not present in this request’s retrieval results, so I cannot present it as a supported citation.",
+                    bases=["unsupported"],
+                )
+        else:
+            # General-background answers are uncited; model-provided citation IDs
+            # must not turn an ordinary question into a false evidence failure.
+            citations = []
         bases: list[str] = ["general_background"]
         if citations:
             if any(item["review_status"] == "reviewed" for item in citations):

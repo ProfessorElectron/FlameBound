@@ -1,12 +1,12 @@
 # FlameBound public release plan
 
 **Status:** Conditional release plan; not a legal clearance or a release authorization.
-**Repository reviewed:** `codex/flamebound-phase0`
-**Review basis:** Current source tree, Python manifests/environment, Git history, and the PSI inventory as inspected on 2026-11-15.
+**Repository reviewed:** `main` at commit `102344f`
+**Review basis:** The current source tree, Python manifests/environment, Git history, and PSI inventory as inspected on 2026-11-15.
 
 ## Release decision at a glance
 
-The current application prototype can operate without the original PSI files. However, the repository contains 54 inventoried PSI source files with unresolved redistribution terms, source-derived audit exports, multiple Git contributors whose authorization under the root MIT license is not documented, and an unpinned Python dependency graph. Do not publish a repository snapshot or source archive containing those unresolved materials until the checklist below is complete.
+The dashboard and deterministic atmospheric calculations can operate without the original PSI files; local PSI passage retrieval cannot. The repository contains 53 tracked PSI source files (plus 25 `.gitkeep` placeholders) and source-derived audit exports. The project lead reports that all contributors have authorized MIT distribution; the repository does not contain the permission records. The Python runtime graph is now locked with `uv.lock`; the `requirements.txt` alternative remains unlocked. Do not publish a repository snapshot or source archive containing materials whose rights remain unresolved.
 
 This plan classifies repository material as:
 
@@ -16,14 +16,14 @@ This plan classifies repository material as:
 
 ## PSI source use and release boundary
 
-The inventory `data/metadata/dataset_inventory.csv` contains 54 records: 53 non-placeholder source files are tracked under `data/raw/nasa_psi/`, and one additional BASS workbook is marked local-only and ignored by Git. The inventory format counts are 31 PDFs, 6 XLSX files, 5 CSV files, 5 ZIP files, 2 PPTX files, and 5 DOCX files, including that local-only workbook. The repository also tracks 24 `.gitkeep` placeholders, which are not source documents. Rights for the 53 tracked PSI source files remain unresolved. None of these source files is needed to launch the current ordinary app workflows.
+The inventory `data/metadata/dataset_inventory.csv` contains 54 records: 53 non-placeholder source files are tracked under `data/raw/nasa_psi/`, and one additional BASS workbook is marked local-only and ignored by Git. The inventory format counts are 31 PDFs, 6 XLSX files, 5 CSV files, 5 ZIP files, 2 PPTX files, and 5 DOCX files, including that local-only workbook. The repository also tracks 25 `.gitkeep` placeholders, which are not source documents. The project has not documented a completed item-level redistribution review for the 53 tracked files. These files are not required for dashboard or atmospheric-calculation startup; they are required for local PSI passage retrieval.
 
 | Area | What source code currently does | Release classification |
 |---|---|---|
 | Frontend dashboard/scientific views | `frontend/src/App.jsx` uses hardcoded illustrative demo records; it does not load the PSI directory. | Frontend source can be considered after contributor authorization and third-party notice review. Do not describe fixture rows as live PSI data. |
 | Atmospheric API/calculations | Calculates from request inputs; it does not require PSI files. | Backend and modelling source can be considered after contributor authorization and dependency review. |
 | Experiment and evidence data services | Current backend services/endpoints are placeholders and do not load raw PSI files. | Code may be included after contributor authorization; explain the unavailable behavior accurately. |
-| Assistant retrieval at runtime | Retrieval can consult an optional SQLite index when configured. No approved source entries are recorded in `ai/ingestion_approvals.csv`; no operational project evidence corpus is established by the current repository state. | Do not ship an index built from PSI sources unless its source rights, excerpts, metadata, and distribution terms have been reviewed and cleared. |
+| Assistant retrieval at runtime | A local lexical retriever checks PSI file hashes against the inventory and searches extractable text from 37 sources. It marks all citations unreviewed, skips 16 non-text PDFs, and excludes the sensitive workbook. The generated cache under `data/index/` is ignored by Git. | The current Git repository tracks PSI sources. Do not include them or a derived index in a new release until source terms, excerpts, and attribution have been reviewed and cleared. The public preclearance archive described in `release_manifest.md` is an older snapshot and does not represent current `main`. |
 | Optional PDF ingestion | `ai/document_ingestion/service.py` has an explicit approval, hash, path containment, size, and PDF-only ingestion path under `data/raw/nasa_psi`. It is an optional workflow, not a requirement for ordinary app launch. | Keep source PDFs out until item-level permission is established. Code may be considered after contributor authorization and a review of its documented purpose. |
 | PSI audit-generation script | `scripts/build_psi_audit.py` reads the five experimental-table CSVs, `BASS test matrix.xlsx`, and four SAFFIRE image/raw index workbooks. It writes copied row values and workbook summaries to `data/processed/audit/`, a header-only harmonised file, and processing-log entries. | Exclude source inputs and audit exports until permission and derived-content review are complete. The script cannot regenerate its PSI audit outputs without those inputs. |
 | Harmonisation and provenance logs | `data/metadata/harmonisation_log.csv` has 75 data rows describing proposed field mappings, source support, and decisions. `data/metadata/processing_log.csv`, the inventory/registry, and `data/processed/audit/source_file_review.csv` include source paths, identifiers, hashes, or file-structure summaries. | Treat as PSI-derived research/provenance material and review for source-derived details, copied wording, sensitive/local paths, and redistribution terms before inclusion. |
@@ -64,15 +64,15 @@ Potentially, after manual review. Keep exact bibliographic citations and stable 
 
 ## Contributor authorization
 
-Git records the following identities and identifiable work. Git authorship is evidence of commit attribution, not evidence of a license grant or consent. No contributor authorization/assignment record was found in the repository review. The root `LICENSE` is MIT and names Arkaprava Bishnu; do not change it as part of this plan.
+Git records the following identities and identifiable work. The project lead confirms that all contributors have authorized distribution of their contributions under the root MIT license. The repository does not include the permission records; retain them with the team’s project records. Git authorship alone is not a license grant. The root `LICENSE` is MIT and names Arkaprava Bishnu; do not change it as part of this plan.
 
 | Identity recorded in Git | Relevant identifiable contributions | Authorization documented? | Confirmation needed |
 |---|---|---|---|
-| `Arkaprava Bishnu <111085273+ProfessorElectron@users.noreply.github.com>` and `ProfessorElectron <arkapravabishnu@gail.com>` | Initial project/scaffold and PSI-table commits; PSI-26/98/99/100 file commits; audit/backend and evidence-coverage hardening. These identities appear likely related, but confirm they represent the same rights holder. | No. Root MIT notice names Arkaprava, but Git history alone does not prove authorization for all contributions or resolve alias ownership. | Confirm identity aliases, authorship/ownership of copyrightable code and original assets, and agreement to the project's MIT distribution terms. |
-| `SHWETARKA BANERJEE <banerjee.sanu167@gmail.com>` | Commit `08e22c9`, frontend UI and package-manifest/lock changes. | No record found. | Confirm the contribution is theirs, identify any third-party assets/snippets, and authorize inclusion under the project's selected license. |
-| `umernawazneal-afk <umernawaz.neal@gmail.com>` | PSI-25 files (`6944c98`), evidence-coverage code/tests, and local RAG implementation (`87dc9ea`). | No record found. | Confirm contribution scope, ownership, third-party material, and authorization under the project's selected license. |
+| `ProfessorElectron` and `Arkaprava Bishnu` | Initial project/scaffold and PSI-table commits; PSI-26/98/99/100 file commits; audit/backend and evidence-coverage hardening. These identities appear likely related; confirm alias ownership in the team record. | Yes, per project lead; confirmation is not stored in this repository. | Keep the team’s permission record and confirm identity aliases. |
+| `SHWETARKA BANERJEE` | Commit `08e22c9`, frontend UI and package-manifest/lock changes. | Yes, per project lead; confirmation is not stored in this repository. | Keep the team’s permission record and retain any third-party asset attributions. |
+| `umernawazneal-afk` | PSI-25 files (`6944c98`), evidence-coverage code/tests, and local RAG implementation (`87dc9ea`). | Yes, per project lead; confirmation is not stored in this repository. | Keep the team’s permission record and retain any third-party material attributions. |
 
-Uncommitted/untracked work has no Git author metadata. Identify each author before distribution, including the AI integration, tests, and recent documentation. Do not contact anyone as part of this plan; the team must obtain and retain confirmations.
+New AI-assisted code and documentation do not have Git author metadata until committed. Record the project lead’s AI-assisted contribution and preserve the SI-use disclosure in the README.
 
 ## Python dependency reproducibility and notices
 

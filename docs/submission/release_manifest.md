@@ -2,6 +2,8 @@
 
 **Candidate type:** Technical review package with distribution hold.
 
+**Historical snapshot notice:** This candidate archive and its inventory were prepared before commit `102344f` added local PSI retrieval. They do not describe the current `main` branch, which tracks 53 PSI source files. The archive was not rebuilt during the current audit; use the current README and repository tree for application behavior, and do not treat this older archive inventory as a current GitHub release manifest.
+
 **Prepared:** 2026-11-15.
 
 **Branch:** `codex/flamebound-phase0`.
@@ -12,7 +14,7 @@ The candidate snapshot contains 117 files. The path inventory records 120 existi
 
 ## Release status
 
-This archive is a functional review candidate that omits PSI sources and source-derived research outputs. It is **not cleared for public redistribution or final submission**. Contributor authorization, PSI-source terms, and a subset of Python package license evidence remain unresolved. The candidate manifest does not grant rights or make legal representations.
+This archive is a functional review candidate that omits PSI sources and source-derived research outputs. It is **not cleared for public redistribution or final submission**. PSI-source terms and a subset of Python package license evidence remain unresolved. The project lead has since confirmed that contributor permissions were received; the confirmation records are not in the repository. The candidate manifest does not grant rights or make legal representations.
 
 The complete path-level inventory is [`release_candidate_inventory.csv`](release_candidate_inventory.csv). It records each file included or excluded from the current working tree and the reason. The archive contains its own copy of that inventory.
 
@@ -25,7 +27,7 @@ The complete path-level inventory is [`release_candidate_inventory.csv`](release
 - Python tests and live Ollama compatibility tests.
 - Small repository configuration files such as `.gitignore`.
 
-The exact paths and SHA-256 hashes are in the inventory CSV. Project authorship and license authorization still require human confirmation.
+The exact paths and SHA-256 hashes are in the inventory CSV. Contributor permission was confirmed by the project lead after this archive was prepared; other release checks remain open.
 
 ## Excluded
 

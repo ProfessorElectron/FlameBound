@@ -1,0 +1,295 @@
+pi,test_id,psi_csv_line,report_printed_page,review_priority,review_reasons,manual_review_status,source_text_status,layout_artifact_status,appendix_observation_raw,ignition_result,spread_evidence,spread_extent,blowoff_evidence,termination_event,coding_status
+Olson,O20,72,,critical,source_identifier_not_found_in_appendix,pending_for_all_rows,not_present_in_appendix_a,not_present_in_appendix_a,,not_reported,not_reported,not_reported,not_reported,not_reported,not_in_appendix_a_uncoded
+Olson,O21,73,,critical,source_identifier_not_found_in_appendix,pending_for_all_rows,not_present_in_appendix_a,not_present_in_appendix_a,,not_reported,not_reported,not_reported,not_reported,not_reported,not_in_appendix_a_uncoded
+Olson,O22,74,,critical,source_identifier_not_found_in_appendix,pending_for_all_rows,not_present_in_appendix_a,not_present_in_appendix_a,,not_reported,not_reported,not_reported,not_reported,not_reported,not_in_appendix_a_uncoded
+Bhattacharjee,B1,2,103,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignited very quickly, turned flow off after spread halfway;
+flame extinguished very quickly; and sooty with blue leading
+edge",ignition_established_reported,spread_reported,partial_sample_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B2,3,104,high,instrument_or_recording_issue_in_note,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"No stills taken, cable came loose; not quite a straight on edge
+view",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B17,18,103,high,repeated_table_header_separated_at_page_break,pending_for_all_rows,unreviewed_pypdf_layout_text,repeated_table_header_separated,"Burned steadily at higher flows, extinguished just as we
+ched a pot of 0.4; vapor jetting more on bottom, possibly
+ause of sample tilted slightly to flow?",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B21,22,104,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignition at 5 cm/s then fan pot turned down slowly after
+flame; spreads halfway; flame goes out at 0.355 pot setting",ignition_established_reported,spread_reported,partial_sample_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Ferkul,F2,25,105,high,ambiguous_rule_mapping,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Tried to ignite, flame would not sustain",ambiguous,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Miller,M1,28,108,high,multiple_termination_events_or_interventions|instrument_or_recording_issue_in_note,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Prolonged ignition, flame initially on both sides, after igniter
+off and flame moved away from end, bottom flame died and
+top flame became all blue and small; very slow propagation;
+changed flow from 10 to 8 cm/s and flame shrank to a circle;
+spread just over 1/3 of sample when we ran out of camera
+card, and put flame out by turning off flow",ignition_established_reported,spread_reported,partial_sample_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M4,31,109,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Mild ignition at 10 cm/s; decreased flow down holding
+constant for 6 min at pot settings of 1.7, 1.0, and 0.55; finally
+extinguished by turning pot down to 0.3",ignition_established_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M5,32,109,high,instrument_or_recording_issue_in_note,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Rick ignited while we were loss of signal and out of contact
+with ISS, unfortunately; ignition was ~3 min per his verbal
+call down when we came back; flame already burning ~1/3 of
+sample, both sides, long and sooty; more vapor jetting on
+bottom due to molten ball attached there, visible when lights
+on to change camera card; turned down to 10 cm/s, then
+further down in increments to 5 cm/s; extinguished at 5 cm/s
+after prolonged flashing; during soot cleaning, Rick noticed
+damage to front door corner by the switches; He sent pictures
+down for us to evaluate for damage; CO reading posttest was
+off-scale; came back during purge reading 500",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M8,35,109,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"25-min burn; turned down flow to extinguish, went out at pot
+0.4; HCl 0.4 > 4.6",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M13,40,108,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Mild ignition at 10 cm/s; decreased flow down holding
+constant for 6 min at pot settings of 1.7, 1.0, and 0.55; finally
+extinguished by turning pot down to 0.3",ignition_established_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M15,42,108,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignited and turned flow down to control flame size during end
+burning, then turned flow up to 20 cm/s and got steady
+spreading there, turned down flow to 15 and got spreading
+and slow extinction there.",ignition_established_reported,spread_reported,extent_unspecified,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M17,44,108,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"30-min burn targeted constant flows of 10, 5, and 3; finally
+turned fan pot to 0 to extinguish.  HCl 0.3 > 3.7",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M18,45,108,high,repeated_table_header_separated_at_page_break,pending_for_all_rows,unreviewed_pypdf_layout_text,repeated_table_header_separated,"26-min burn; flow briefly at 15 cm/s but flame was too strong
+so turned down; HCl 0 > 3.1,  extinguished 8 cm/s",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M20,47,109,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Flame took some time to establish, initially only on bottom of
+fuel; ignition at 10 cm/s (left 8 min) then flow down to 8 cm/s
+(flame out after 3 more minutes)",ignition_established_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O2,49,110,high,repeated_table_header_separated_at_page_break,pending_for_all_rows,unreviewed_pypdf_layout_text,repeated_table_header_separated,"Ignited at 2 cm/s, and got dim flame that got sooty with lots
+of vapor jetting, reduced flow to 1.5 pot and got less vapor
+jetting test; still sooty at these low flows",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O3a,50,111,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Flame extinguished as soon as he turned flow down,
+probably overshot, flame sooty at 5 cm/s",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O5a,53,111,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Hard to ignite, broke two igniters, burned for 9 min then
+blew out with pot of 4.0, tried to stay lit but blew off after
+multiple oscillations.",ignition_established_reported,not_reported,not_reported,blowoff_reported,blowoff_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O10,60,110,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Leading edge (LE) blew out at fan 81, 25 s for rest of flame
+to blowoff at maximum flow",not_reported,not_reported,not_reported,blowoff_reported,blowoff_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O17,69,110,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Stable burns at slightly higher flows, LE blowoff  at fan 72
+and turned down flow but flame did not recover and
+extinguished even after flow was down to 43-44",not_reported,not_reported,not_reported,blowoff_reported,blowoff_reported|operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O18,70,110,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Got rod hot, blue flame, turned flow up to pot 4.0, stag
+region blew out, Alex turned down quickly to 1.5 and got it
+to restabilize; we repeated it but it would not restabilize
+second time and flame extinguished after multiple
+oscillations at pot 1.0, after 1.5 would not restabilize",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P2,76,106,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Nice stable burn at low velocity, mostly blue with some inner
+soot at higher flow, stable flame at pot 0.33, did not get
+extinction on stills, but was just fan off, not slow ramp",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P3b,78,107,high,instrument_or_recording_issue_in_note,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Very low velocity test to get limiting spread rate, pot 0.32
+spread, 0.31 spread, etc.; power failed to camera?; fan still
+running; camera power cable needed repair and taping to
+camera body to make it work",not_reported,spread_reported,extent_unspecified,not_reported,not_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P5,80,107,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Fan pot 1.5 (5 cm/s), 0.9, 0.4, 0.36, 0.32, 0.308, 0.3, 0.29,
+0.28 (flame persisted for all) finally turned down flow to 0 to
+extinguish; HCL 0 > 4.7; lots of fuel left behind, conical
+shape",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P12,85,106,high,instrument_or_recording_issue_in_note,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Loss of signal before extinguished, oscillating at 0.36, out
+immediately at 0.34, multiple steady spread flows",not_reported,spread_reported,extent_unspecified,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P18,92,106,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Alternated fan pot between 1 and 2 at 1-min intervals to try to
+get time constant resolution; finally turned pot down slowly,
+extinction at fan pot 0.32",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P20,94,106,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Alternated fan pot between 1 and 2 at 1-min intervals to try to
+get time constant resolution; finally turned pot down slowly,
+extinction at fan pot 0.335",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P21b,96,106,high,repeated_table_header_separated_at_page_break|ambiguous_rule_mapping,pending_for_all_rows,unreviewed_pypdf_layout_text,repeated_table_header_separated,"Igniter broke after third attempt to ignite flattened end of
+sample",ambiguous,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P23,99,107,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Alternated fan pot between 1 and 2 at 1-min then 2-min
+intervals to try to get time constant resolution; finally turned
+pot down slowly, extinction at fan pot 0.38",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P24,100,107,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Alternated fan pot between 1 and 2 at 1-min intervals to try to
+get time constant resolution; finally turned pot down slowly,
+extinction at fan pot 0.30",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T7,108,113,high,multiple_termination_events_or_interventions,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Broke one igniter quickly, took a while to ignite, turned pot
+down in series  ignition at 3.4, 1.6, 1.0, 0.4, 0.36, 0.34, 0.32,
+0.31, 0.30, 0.29, 0.285, 0.28 extinction finally, HCl 1.8",ignition_established_reported,not_reported,not_reported,not_reported,operator_intervention_reported|extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T24,124,112,high,repeated_table_header_separated_at_page_break,pending_for_all_rows,unreviewed_pypdf_layout_text,repeated_table_header_separated,"Ignited top of sample with retractable igniter and got steady
+spread of a one-sided flame",ignition_established_reported,spread_reported,extent_unspecified,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B3,4,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Probably 20.6 O2 to start; lower flow flames much more blue
+overall; still some soot though",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B4,5,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Bubble layer thickness increases with sample thickness,not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B5,6,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Repeat of B2 test conditions, to get top view images; question
+the 20.9 reading; all others were 20.6 this day",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B6,7,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Steady burning at 3 and 5 cm/s, did not reach 10 cm/s before
+end of sample, complete burnout, HCl –>0.3",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B7,8,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Very long bubble layer,not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B8,9,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Spread at 10 cm/s, did not blowoff",not_reported,spread_reported,extent_unspecified,blowoff_explicitly_not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B9,10,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Steady burning at 2 cm/s, extinguished at 0.35",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B10,11,103,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Multiple velocities for steady spread, extinguished at pot 0.35",not_reported,spread_reported,extent_unspecified,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B11,12,103,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Multiple velocities for steady spread, extinguished at pot 0.35",not_reported,spread_reported,extent_unspecified,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B12,13,103,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Mostly blue, soot only on bottom",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B13,14,103,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Multiple velocities for steady spread, extinguished at pot 0.35",not_reported,spread_reported,extent_unspecified,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B14,15,103,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCl O, only brief ignition, flame extinguished",brief_or_unsustained_ignition_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B15,16,103,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Spread at 10 cm/s, did not blowoff",not_reported,spread_reported,extent_unspecified,blowoff_explicitly_not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B16,17,103,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCl 1.1 > 1.3; flame quenched after prolonged burn at 0.4
+pot, one-sided flame; spread to top side and quenched
+immediately; did igniter wire affect top flame?",not_reported,spread_reported,extent_unspecified,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B18,19,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCl 0.6 > 0.9, flame blew out at a fan pot of 7.0",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B19,20,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,HCl 1.3 > 1.4; flame blew out at a pot of 6.0,not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Bhattacharjee,B20,21,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,HCl 0.9 > 1.1; flame burned entire sample,ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Bhattacharjee,B22,23,104,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignition at 5 cm/s then decreased flow in step, fan pot 1.7,
+0.5, 0.4, 0.36 (flame out)",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Ferkul,F1,24,105,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignited briefly but did not spread at all and extinguished
+while the igniter was still on",brief_or_unsustained_ignition_reported,no_spread_reported,not_applicable,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Ferkul,F3,26,105,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Brief ignition flash, no sustained flame; no postburn sensor
+readings taken",brief_or_unsustained_ignition_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Ferkul,F4,27,105,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Long ignition, but blue flame established at 3 cm/s, reduced
+flow in increments: potentiometers 0.6, 0.4, 0.35, 0.32, 0.31,
+0.305 flame extinguished",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M2,29,109,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignite at 20 cm/s, turn down to 15 cm/s after spread away
+from igniter; seemed steady, so turned down to 13 cm/s;
+flame got very dim, so increased flow to 14 cm/s, but it self-
+extinguished",ignition_established_reported,spread_reported,extent_unspecified,not_reported,self_extinction_reported,provisional_ai_rule_based_unverified
+Miller,M3,30,109,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Extinguished at 18 cm/s; HCl 0.6 > 2.6,not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M6,33,109,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Aggressive ignition led to large flame initially; once flame
+settled down, we kept flow low and had two flow plateaus
+(pot 0.4 and 0.36); when flame reached end of sample it
+started backing up and spreading along the edges.",ignition_established_reported,spread_reported,extent_unspecified,not_reported,not_reported,provisional_ai_rule_based_unverified
+Miller,M7,34,109,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,18 min burn; burned entire sample; HCl 2.2 > 3.9,ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Miller,M9,36,109,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignited at 10 cm/s, photographs every 5 s or so,  turned up
+flow when flame looked weak; died after 15 min at 14 cm/s;
+17-min burn; HCl 0 > 1.7",ignition_established_reported,not_reported,not_reported,not_reported,operator_intervention_reported,provisional_ai_rule_based_unverified
+Miller,M10,37,108,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Long burn, quick ignition, flame in seconds, kept it on 40 s +
+2nd on for another 10 to 15 s when it was shrinking; multiple
+flows for steady spreading; flame big at 17, so only left it
+there 3 min; other flows longer; flame self -extinguished at 8
+cm/s after almost 10 min; Alex saw it going out and locked
+shutter for the last few seconds; pictures start after ignition ,
+about every 8 s",ignition_established_reported,spread_reported,extent_unspecified,not_reported,self_extinction_reported,provisional_ai_rule_based_unverified
+Miller,M11,38,108,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"29-min burn; extinguished at 12 cm/s., HCl 0.5 > 5.0",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Miller,M12,39,108,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Vigorous ignition led to trying to get flame under control;
+finally had about  plateaus at pot = 0.35, 0.4, and again 0.35",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Miller,M14,41,108,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Prolonged ignition, followed by flow reduction after flame
+moved away from igniter region and spread steadily; flame
+self-extinguished at an air reading of 9 cm/s.",ignition_established_reported,spread_reported,extent_unspecified,not_reported,self_extinction_reported,provisional_ai_rule_based_unverified
+Miller,M16,43,108,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Burned at decreasing flow down to 1 cm/s or so, still fine, at
+end of sample, turned up flow to 10 cm/s and flame got really
+long; turned it down but Alex reported some soot on the door
+and some on the heat sink; dry wipe would not wipe off; try
+Monday with some other—water?",ignition_established_reported,not_reported,not_reported,not_reported,operator_intervention_reported,provisional_ai_rule_based_unverified
+Miller,M19,46,109,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Burned with decreasing flows until it went out on its own at 5
+cm/s",ignition_established_reported,not_reported,not_reported,not_reported,self_extinction_reported,provisional_ai_rule_based_unverified
+Olson,O1,48,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Bracket test with decreasing flows; very sooty long flame at
+high flows; rod very thinned out and was wobbling due to
+vapor jetting later in test; Rick broke it off holder during
+readjustments",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O3b,51,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Flame sooty even at lower flows, didn't get blue until air
+reading was zero",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O4,52,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Larger rod, decreased flow, extinguished at 0.36, HCl 9.7",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O5b,54,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Would not sustain a flame without igniter on, broke igniter
+again",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O6,55,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,-----------------------------------------,not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O7,56,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Blowoff fan 97, HCl post 4.9",not_reported,not_reported,not_reported,blowoff_reported,blowoff_reported,provisional_ai_rule_based_unverified
+Olson,O8a,57,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Quench at pot 0.31, HCL 4.8 to 5.9",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O8b,58,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Blowoff fan 78, HCl prepost 5.9 to 7.9",not_reported,not_reported,not_reported,blowoff_reported,blowoff_reported,provisional_ai_rule_based_unverified
+Olson,O9,59,111,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Blowoff fan 68, HCl 7.5 to 9.3",not_reported,not_reported,not_reported,blowoff_reported,blowoff_reported,provisional_ai_rule_based_unverified
+Olson,O11,61,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Repeat of clear rod O8b test, to compare black versus clear
+for stagnation flame, blowoff at pot of 6.0, fan slightly
+higher than O8b, HCl 2.8",not_reported,not_reported,not_reported,blowoff_reported,blowoff_reported,provisional_ai_rule_based_unverified
+Olson,O12,62,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"No sustained flame at any flow, flame with igniter but died
+immediately upon igniter removal, HCL 12.3",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O13a,63,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignited and burned at 5 pot settings, flame self-extinguished
+after 3+ min at pot 0.31",ignition_established_reported,not_reported,not_reported,not_reported,self_extinction_reported,provisional_ai_rule_based_unverified
+Olson,O13b,64,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Only stayed lit at 0.9 for less than a minute,not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O14,65,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignition at 5 cm/s then slow pot decreases to quenching pot
+0.28",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O15a,66,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Decrease flow to extinction at 0.32 pot, from 0.35 pot. 1.5
+min at 5 cm/s; 2.5 min pot 1.0; 3.5 min at 0.5; 3.5 min 0.35;
+slow turn down to 0.32, flame out fairly quickly",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O15b,67,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Reburn of same rod as previous; decreased flow to extinction
+at 0.27 pot, much lower than previous; rod heatup effect? 1
+min 5 cm/s; 3.5 min pot 0.5; 5 min 0.35; 4 min 0.34; 4 min
+0.33; 3 min 0.32; 1 min 0.31; 1 min 0.3; 1 min 0.29; 1.5 min
+0.28; 0.27 out",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Olson,O16,68,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Brief flame at end of first ignition, but no joy on sustained
+flame",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Olson,O19,71,110,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignition at 5 cm/s then slow pot decreases to quenching pot
+0.288",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P1,75,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Broke –20, –21 igniters, –22 worked; nice flame, got down to
+extinction at pot 0.315 (finite low flow), very slow increments",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P3a,77,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Repeat of last test with clear rod; extinguished at 0.3 pot very
+small flame, but steady spread",not_reported,spread_reported,extent_unspecified,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P4,79,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCl 0.9 > 1.8, long slow burn, steady at multiple pots until
+turned off flow",not_reported,not_reported,not_reported,not_reported,operator_intervention_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P6,81,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCl 0 > 0.9, steady burning until turned flow off, multiple pot
+settings",ignition_established_reported,not_reported,not_reported,not_reported,operator_intervention_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P8,82,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCl 0.9 > 0.9, would not stay lit, tip of sample was flat",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P9,83,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Fan pot 1.5 (5 cm/s), 0.9, 0.4, 0.36, 0.32, 0.3, 0.28 flame out
+at 0.28; HCL 4.7 > 4.5; flame did not leave conical portion
+behind, rather fuel was consumed but final sample shape was
+very irregular",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P10,84,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCl 0.3 > 0.9, steady burn at multiple velocities, finite
+quench at pot 0.3",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P13a,86,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Fan pot 1.1 (5 cm/s), 0.4, 0.36, 0.32, 0.3, 0.28, 0.26; flame out
+when pot turned to 0; HCL 0.5 > 4.1; flame reached front of
+sample and began to wrap around",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P13b,87,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Fan pot 1.3 (5 cm/s), 0.4, 0.36, 0.32; flame out when pot
+turned to 0.32",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P14,88,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"All blue, extinguished at 0.31",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P15,89,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Nice stable burn with sooty tail but blue leading edge,not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P16,90,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Extinguished at pot 0.32, one high flow setting",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P17,91,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"A few finite flows, then tried blowoff without success, turned
+back down to 2 cm/s, then 0.36, 0.34 pots, oscillated and out
+at 0.34; leading edge receded slightly but did not blowoff",not_reported,not_reported,not_reported,blowoff_explicitly_not_reported,not_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P19,93,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Tried blowoff, did not blowoff at pot 10 2 restrictors, flame
+out at 0.32, sample mostly gone",not_reported,not_reported,not_reported,blowoff_explicitly_not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P21a,95,106,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Flame self-extinguished at 5 cm/s after sample end became
+flat, dim flame",not_reported,not_reported,not_reported,not_reported,self_extinction_reported,provisional_ai_rule_based_unverified
+Fernandez-Pello,P22a,97,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Extinguished at higher flow, possibly rod not preheated
+enough by a bit, CO readings elevated, slow response",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P22b,98,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Extinguished at lower flow than P22a by a bit, longer slower
+decrease in flow, CO elevated, slow response",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+Fernandez-Pello,P25,101,107,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Reburn of 217m in opposed geometry, repeat of P22b,
+extinguished at same 0.31 pot, more sparklers from flame,
+and less leading edge vapor jetting, or more central jetting;
+rod warped downward in video view at end of test,
+asymmetrical instabilities noted briefly at pot change to 0.32,
+CO elevated, slow response",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T1,102,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Compound Specific Analyzer-Combustion Products (CSA-
+CP) unit 1024; Carbon Dioxide Monitor  (CDM) unit 1018;
+Prefill O2 reading = 20.9 percent; GN2 fill was from video
+display time 10:53 to 12:31 at maximum GN2 flow rate (pot =
+10); Video display time is currently 1 day plus 6    min 10 s
+ahead of actual GMT; flow velocity held constant",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T2,103,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Flow velocity changed to 9 to 5 fairly early then very late in
+the burn changed to 4",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T3,104,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Multiple ignition attempts on card 3, brief flames go out",brief_or_unsustained_ignition_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T4,105,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"O2 reading creeped up slightly after a long pause in
+operations; flow velocity changed immediately after ignition
+down to 1 (fan pot 0.9); extinguished after turning into
+flamelet",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T5,106,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCN 0 HCL 0.6; ignited at 10, turned down to 2, then 1,
+sample very small and dim, but seemed to burn full sample
+length as a flamelet",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T6,107,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCL 0.9 at the end, still did not extinguish",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T9,109,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Brief ignition but flame extinguished before spreading
+beyond igniter",brief_or_unsustained_ignition_reported,limited_to_igniter_region_reported,not_beyond_igniter_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T10,110,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Brief ignition but flame extinguished before spreading
+beyond igniter",brief_or_unsustained_ignition_reported,limited_to_igniter_region_reported,not_beyond_igniter_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T11,111,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Burned completely, steady, HCl 0.3 to 0.9",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T12,112,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Extinguished quickly,not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T13,113,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"HCL 0.2 end, 0.1 start, no HCN, flame extinguished quickly
+after flow change.",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T14,114,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Extinguished as we reduced flow below 3 cm/s,not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T15,115,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Initial air reading is 15, but Rick did not wait long enough for
+the anemometer to stabilize; actual airspeed is about 9 cm/s;
+no flow restrictors installed, but flow only maxed out to 29
+cm/s; no blowoff attained",not_reported,not_reported,not_reported,blowoff_explicitly_not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T16,116,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Initial HCl 0.2 final 0.5, no HCN, flame spread whole sample
+at 3 cm/s",not_reported,spread_reported,full_sample_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T17,117,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Tried to blowoff, but did not",not_reported,not_reported,not_reported,blowoff_explicitly_not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T18,118,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Brief ignition but flame extinguished  as it spread away from
+igniter, further than previous runs today",brief_or_unsustained_ignition_reported,spread_reported,extent_unspecified,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T19,119,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Steady burn, HCL 0.3 > 0.6",not_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T20,120,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Quick extinction when we turned air down to 3 cm/s, HCl 0.8
+end",not_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T21,121,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Successful blowoff! HCl still 0.8 end,not_reported,not_reported,not_reported,blowoff_reported,blowoff_reported,provisional_ai_rule_based_unverified
+T'ien,T22,122,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignited at 11, turned down to 5 and extinguished, HCl 2.0",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T23,123,112,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Did not ignite with moved igniter, HCl 0.8",explicit_no_ignition_reported,not_reported,not_applicable,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T25,125,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Ignition at 5 cm/s then decrease to 2.5 cm/s and hold constant,ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T26,126,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,Ignition at 5 cm/s then decrease to 2.5 cm/s and hold constant,ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T27,127,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Ignition at 5 cm/s, then quickly to 2 cm/s (fan pot 0.7); fuel is
+burned out",ignition_established_reported,not_reported,not_reported,not_reported,not_reported,provisional_ai_rule_based_unverified
+T'ien,T28a,128,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Tried to get one-sided ignition, but flame only briefly flashed
+then went out",brief_or_unsustained_ignition_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T28b,129,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Tried to get one-sided ignition, but again flame only briefly
+flashed then went out",brief_or_unsustained_ignition_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified
+T'ien,T29,130,113,standard,routine_source_transcription_and_code_check,pending_for_all_rows,unreviewed_pypdf_layout_text,none_detected,"Alex commented that he thought the angle of the igniter
+should be reversed to get one-sided ignition, so he tried that;
+one-sided flame initially but quickly became two -sided; after
+ignition, fan pot changed to 0.6 and flame went out after a
+few seconds",ignition_established_reported,not_reported,not_reported,not_reported,extinction_reported_unspecified,provisional_ai_rule_based_unverified

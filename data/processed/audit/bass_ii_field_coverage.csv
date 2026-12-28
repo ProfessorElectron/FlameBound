@@ -1,0 +1,176 @@
+pi,field_or_metric,denominator_rows,nonblank_or_count,blank_or_not_applicable,coverage_status
+ALL,PSI CSV: PI,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Test #,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Date,129,129,0,raw syntactic availability only
+ALL,PSI CSV: GMT,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Sample #,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Fuel Sample Material,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Flow restrictor,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Fan display,129,116,13,raw syntactic availability only
+ALL,PSI CSV: Air display,129,125,4,raw syntactic availability only
+ALL,PSI CSV: Radiometer gain   (1000   250   50   10),129,129,0,raw syntactic availability only
+ALL,PSI CSV: Total Frames Shot,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Calibrated  initial O2 % by vol ,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Calibrated final O2 % by vol,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Initial CO2 % by vol,129,129,0,raw syntactic availability only
+ALL,PSI CSV: Final CO2 % by vol,129,128,1,raw syntactic availability only
+ALL,PSI CSV: Initial CO (ppm),129,129,0,raw syntactic availability only
+ALL,PSI CSV: Final CO (ppm),129,128,1,raw syntactic availability only
+ALL,Appendix A: matched PI/test identifiers,129,126,3,identifier match; not outcome validation
+ALL,Appendix A: non-dash observation text,129,125,4,text present; not a coded or verified outcome
+ALL,Appendix A: dash-only observation cells,129,1,128,placeholder text retained; not interpreted
+ALL,Appendix A: eight-token layout extractions,129,126,3,raw text tokens; not verified measurements
+ALL,Appendix A: separated page-header artifacts,129,5,124,layout artifacts preserved separately
+ALL,Appendix A: identifiers absent from appendix,129,3,126,unmatched PSI row; source discrepancy
+ALL,PSI CSV schema: Total pressure,129,0,129,field not present in source header
+ALL,PSI CSV schema: Ambient temperature,129,0,129,field not present in source header
+Bhattacharjee,PSI CSV: PI,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Test #,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Date,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: GMT,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Sample #,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Fuel Sample Material,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Flow restrictor,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Fan display,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Air display,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Radiometer gain   (1000   250   50   10),22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Total Frames Shot,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Calibrated  initial O2 % by vol ,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Calibrated final O2 % by vol,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Initial CO2 % by vol,22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Final CO2 % by vol,22,21,1,raw syntactic availability only
+Bhattacharjee,PSI CSV: Initial CO (ppm),22,22,0,raw syntactic availability only
+Bhattacharjee,PSI CSV: Final CO (ppm),22,21,1,raw syntactic availability only
+Bhattacharjee,Appendix A: matched PI/test identifiers,22,22,0,identifier match; not outcome validation
+Bhattacharjee,Appendix A: non-dash observation text,22,22,0,text present; not a coded or verified outcome
+Bhattacharjee,Appendix A: dash-only observation cells,22,0,22,placeholder text retained; not interpreted
+Bhattacharjee,Appendix A: eight-token layout extractions,22,22,0,raw text tokens; not verified measurements
+Bhattacharjee,Appendix A: separated page-header artifacts,22,1,21,layout artifacts preserved separately
+Bhattacharjee,Appendix A: identifiers absent from appendix,22,0,22,unmatched PSI row; source discrepancy
+Bhattacharjee,PSI CSV schema: Total pressure,22,0,22,field not present in source header
+Bhattacharjee,PSI CSV schema: Ambient temperature,22,0,22,field not present in source header
+Ferkul,PSI CSV: PI,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Test #,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Date,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: GMT,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Sample #,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Fuel Sample Material,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Flow restrictor,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Fan display,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Air display,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Radiometer gain   (1000   250   50   10),4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Total Frames Shot,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Calibrated  initial O2 % by vol ,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Calibrated final O2 % by vol,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Initial CO2 % by vol,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Final CO2 % by vol,4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Initial CO (ppm),4,4,0,raw syntactic availability only
+Ferkul,PSI CSV: Final CO (ppm),4,4,0,raw syntactic availability only
+Ferkul,Appendix A: matched PI/test identifiers,4,4,0,identifier match; not outcome validation
+Ferkul,Appendix A: non-dash observation text,4,4,0,text present; not a coded or verified outcome
+Ferkul,Appendix A: dash-only observation cells,4,0,4,placeholder text retained; not interpreted
+Ferkul,Appendix A: eight-token layout extractions,4,4,0,raw text tokens; not verified measurements
+Ferkul,Appendix A: separated page-header artifacts,4,0,4,layout artifacts preserved separately
+Ferkul,Appendix A: identifiers absent from appendix,4,0,4,unmatched PSI row; source discrepancy
+Ferkul,PSI CSV schema: Total pressure,4,0,4,field not present in source header
+Ferkul,PSI CSV schema: Ambient temperature,4,0,4,field not present in source header
+Fernandez-Pello,PSI CSV: PI,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Test #,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Date,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: GMT,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Sample #,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Fuel Sample Material,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Flow restrictor,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Fan display,27,23,4,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Air display,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Radiometer gain   (1000   250   50   10),27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Total Frames Shot,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Calibrated  initial O2 % by vol ,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Calibrated final O2 % by vol,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Initial CO2 % by vol,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Final CO2 % by vol,27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Initial CO (ppm),27,27,0,raw syntactic availability only
+Fernandez-Pello,PSI CSV: Final CO (ppm),27,27,0,raw syntactic availability only
+Fernandez-Pello,Appendix A: matched PI/test identifiers,27,27,0,identifier match; not outcome validation
+Fernandez-Pello,Appendix A: non-dash observation text,27,27,0,text present; not a coded or verified outcome
+Fernandez-Pello,Appendix A: dash-only observation cells,27,0,27,placeholder text retained; not interpreted
+Fernandez-Pello,Appendix A: eight-token layout extractions,27,27,0,raw text tokens; not verified measurements
+Fernandez-Pello,Appendix A: separated page-header artifacts,27,1,26,layout artifacts preserved separately
+Fernandez-Pello,Appendix A: identifiers absent from appendix,27,0,27,unmatched PSI row; source discrepancy
+Fernandez-Pello,PSI CSV schema: Total pressure,27,0,27,field not present in source header
+Fernandez-Pello,PSI CSV schema: Ambient temperature,27,0,27,field not present in source header
+Miller,PSI CSV: PI,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Test #,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Date,20,20,0,raw syntactic availability only
+Miller,PSI CSV: GMT,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Sample #,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Fuel Sample Material,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Flow restrictor,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Fan display,20,19,1,raw syntactic availability only
+Miller,PSI CSV: Air display,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Radiometer gain   (1000   250   50   10),20,20,0,raw syntactic availability only
+Miller,PSI CSV: Total Frames Shot,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Calibrated  initial O2 % by vol ,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Calibrated final O2 % by vol,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Initial CO2 % by vol,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Final CO2 % by vol,20,20,0,raw syntactic availability only
+Miller,PSI CSV: Initial CO (ppm),20,20,0,raw syntactic availability only
+Miller,PSI CSV: Final CO (ppm),20,20,0,raw syntactic availability only
+Miller,Appendix A: matched PI/test identifiers,20,20,0,identifier match; not outcome validation
+Miller,Appendix A: non-dash observation text,20,20,0,text present; not a coded or verified outcome
+Miller,Appendix A: dash-only observation cells,20,0,20,placeholder text retained; not interpreted
+Miller,Appendix A: eight-token layout extractions,20,20,0,raw text tokens; not verified measurements
+Miller,Appendix A: separated page-header artifacts,20,1,19,layout artifacts preserved separately
+Miller,Appendix A: identifiers absent from appendix,20,0,20,unmatched PSI row; source discrepancy
+Miller,PSI CSV schema: Total pressure,20,0,20,field not present in source header
+Miller,PSI CSV schema: Ambient temperature,20,0,20,field not present in source header
+Olson,PSI CSV: PI,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Test #,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Date,27,27,0,raw syntactic availability only
+Olson,PSI CSV: GMT,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Sample #,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Fuel Sample Material,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Flow restrictor,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Fan display,27,25,2,raw syntactic availability only
+Olson,PSI CSV: Air display,27,23,4,raw syntactic availability only
+Olson,PSI CSV: Radiometer gain   (1000   250   50   10),27,27,0,raw syntactic availability only
+Olson,PSI CSV: Total Frames Shot,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Calibrated  initial O2 % by vol ,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Calibrated final O2 % by vol,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Initial CO2 % by vol,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Final CO2 % by vol,27,27,0,raw syntactic availability only
+Olson,PSI CSV: Initial CO (ppm),27,27,0,raw syntactic availability only
+Olson,PSI CSV: Final CO (ppm),27,27,0,raw syntactic availability only
+Olson,Appendix A: matched PI/test identifiers,27,24,3,identifier match; not outcome validation
+Olson,Appendix A: non-dash observation text,27,23,4,text present; not a coded or verified outcome
+Olson,Appendix A: dash-only observation cells,27,1,26,placeholder text retained; not interpreted
+Olson,Appendix A: eight-token layout extractions,27,24,3,raw text tokens; not verified measurements
+Olson,Appendix A: separated page-header artifacts,27,1,26,layout artifacts preserved separately
+Olson,Appendix A: identifiers absent from appendix,27,3,24,unmatched PSI row; source discrepancy
+Olson,PSI CSV schema: Total pressure,27,0,27,field not present in source header
+Olson,PSI CSV schema: Ambient temperature,27,0,27,field not present in source header
+T'ien,PSI CSV: PI,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Test #,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Date,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: GMT,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Sample #,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Fuel Sample Material,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Flow restrictor,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Fan display,29,23,6,raw syntactic availability only
+T'ien,PSI CSV: Air display,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Radiometer gain   (1000   250   50   10),29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Total Frames Shot,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Calibrated  initial O2 % by vol ,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Calibrated final O2 % by vol,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Initial CO2 % by vol,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Final CO2 % by vol,29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Initial CO (ppm),29,29,0,raw syntactic availability only
+T'ien,PSI CSV: Final CO (ppm),29,29,0,raw syntactic availability only
+T'ien,Appendix A: matched PI/test identifiers,29,29,0,identifier match; not outcome validation
+T'ien,Appendix A: non-dash observation text,29,29,0,text present; not a coded or verified outcome
+T'ien,Appendix A: dash-only observation cells,29,0,29,placeholder text retained; not interpreted
+T'ien,Appendix A: eight-token layout extractions,29,29,0,raw text tokens; not verified measurements
+T'ien,Appendix A: separated page-header artifacts,29,1,28,layout artifacts preserved separately
+T'ien,Appendix A: identifiers absent from appendix,29,0,29,unmatched PSI row; source discrepancy
+T'ien,PSI CSV schema: Total pressure,29,0,29,field not present in source header
+T'ien,PSI CSV schema: Ambient temperature,29,0,29,field not present in source header

@@ -65,6 +65,8 @@ Use `data/template/test_points_template.csv` as the header template. Leave numer
 | `extinction_limit_raw` | string | Reported limiting condition/value and unit; do not merge unlike limit definitions. |
 | `measurement_uncertainty_raw` | string | Reported uncertainty, error bars, or instrument precision with units/method. |
 
+For BASS-II Appendix A, do not force multi-event free text into `outcome_label`. The draft [BASS-II observation coding rubric](scientific_review/bass_ii_outcome_coding_rubric.md) separates ignition, spread evidence, spread extent, and termination events. It is not yet an approved cross-investigation mapping, and no outcomes have been added to the harmonised dataset.
+
 ### Quality and derived values
 
 | Field | Type | Meaning / rule |

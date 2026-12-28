@@ -1,0 +1,14 @@
+pi,test_id,report_printed_page,source_visual_check,provisional_code_consistency,review_note,human_second_review_status
+Bhattacharjee,B1,103,observation located and semantically checked,consistent,"Spread halfway, operator flow shutoff, and subsequent extinction are all explicit; sequence retained.",pending
+Bhattacharjee,B14,103,observation located and semantically checked,consistent,"Brief ignition and extinction are explicit; no spread outcome is stated.",pending
+Bhattacharjee,B8,104,observation located and semantically checked,consistent,"Spread at 10 cm/s and explicit no-blowoff wording are present.",pending
+Ferkul,F1,105,observation located and semantically checked,consistent,"Brief ignition, no spread, and extinction while igniter remained on are explicit.",pending
+Ferkul,F2,105,observation located and semantically checked,consistent,"Attempted ignition and failure to sustain are explicit; whether flame was briefly established remains ambiguous.",pending
+Fernandez-Pello,P3b,107,observation located and semantically checked,consistent,"Spread at listed potentiometer settings and camera power/repair issue are explicit; no spread extent is stated.",pending
+Olson,O7,111,observation located and semantically checked,consistent,"Blowoff is explicit; the note does not state ignition or spread outcome.",pending
+Miller,M19,109,observation located and semantically checked,consistent,"Burning under decreasing flow and self-extinction at 5 cm/s are explicit; propagation is not stated.",pending
+Miller,M14,108,observation located and semantically checked,consistent,"Spread away from the igniter region and later self-extinction are explicit.",pending
+T'ien,T23,112,observation located and semantically checked,consistent,"Failure to ignite with the moved igniter is explicit.",pending
+Bhattacharjee,B2,104,observation located and semantically checked,consistent,"The note concerns missing still images and an imperfect camera view, not a combustion outcome.",pending
+Olson,O6,111,dash-only observation confirmed,consistent,"The source observation cell contains only a dash line; no outcome is coded.",pending
+Miller,M1,108,observation located and semantically checked,consistent,"Slow propagation, spread over about one third of the sample, and operator flow shutoff are explicit.",pending

@@ -29,6 +29,7 @@ AUDIT_COLUMNS = [
     "verification_status", "unresolved_reason", "duplicate_key",
     "duplicate_source_record", "duplicate_group_size",
 ]
+SCRIPT_VERSION = "0.2.0"
 
 
 def scalar(value: Any) -> Any:
@@ -50,6 +51,20 @@ def canon(value: Any) -> str:
     if isinstance(value, float) and value.is_integer():
         return str(int(value))
     return str(value).strip()
+
+
+def is_bass_matrix_candidate(sheet_name: str, as_run: Any, test_no: Any, sample_no: Any) -> bool:
+    """Require a complete BASS run/test/sample key before counting a test row."""
+    if sheet_name in {"Data without TP", "TP without Data"}:
+        return False
+    parts = [canon(as_run), canon(test_no), canon(sample_no)]
+    if not all(parts):
+        return False
+    if parts[1].casefold() in {"setup", "no data"}:
+        return False
+    if parts[0].casefold().startswith("no data"):
+        return False
+    return True
 
 
 def append_raw_record(rows, investigation, source_file, sheet, row_num,
@@ -120,12 +135,7 @@ def load_bass_workbook(rows):
             test_no = mapping.get("test no.", "")
             sample_no = mapping.get("sample no.", "")
             key_values = [canon(as_run), canon(test_no), canon(sample_no)]
-            candidate = (
-                sheet_name not in {"Data without TP", "TP without Data"}
-                and any(key_values)
-                and canon(test_no).casefold() not in {"setup", "no data"}
-                and not canon(as_run).casefold().startswith("no data")
-            )
+            candidate = is_bass_matrix_candidate(sheet_name, as_run, test_no, sample_no)
             role = "candidate_record_unverified" if candidate else (
                 "availability_or_setup_annotation" if any(key_values) or sheet_name in {"Data without TP", "TP without Data"}
                 else "annotation_or_note"
@@ -133,7 +143,7 @@ def load_bass_workbook(rows):
             identifier = " | ".join(key_values) if candidate else ""
             reason = (
                 "As-run observation is available, but row-level label mapping and the full PSI crosswalk remain unreviewed."
-                if candidate else "Setup, file-availability, heading, or annotation row; not a verified test point."
+                if candidate else "Setup, file-availability, heading, partial-key, or annotation row; no complete as-run/test/sample key establishes a test candidate."
             )
             dup_key = "|".join(key_values) if candidate else ""
             append_raw_record(rows, investigation, filename, sheet_name, idx,
@@ -186,23 +196,25 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def append_processing_log(entries):
+def append_processing_log(entries, process_id=None):
     path = REPO / "data" / "metadata" / "processing_log.csv"
     with path.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
         fields = reader.fieldnames or []
         existing = list(reader)
-    existing = [r for r in existing if r.get("process_id") != "psi_audit_20261115_v1"]
     timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    if process_id is None:
+        process_id = "psi_audit_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
+    existing = [r for r in existing if r.get("process_id") != process_id]
     for source_path, output_path, input_count, output_count, action, warning in entries:
         source = REPO / source_path
         output = REPO / output_path
         existing.append({
-            "process_id": "psi_audit_20261115_v1",
+            "process_id": process_id,
             "source_path": source_path,
             "output_path": output_path,
             "script": "scripts/build_psi_audit.py",
-            "script_version": "0.1.0",
+            "script_version": SCRIPT_VERSION,
             "timestamp_utc": timestamp,
             "input_checksum_sha256": sha256(source) if source.is_file() else "",
             "output_checksum_sha256": sha256(output),
